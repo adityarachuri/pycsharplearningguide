@@ -11,7 +11,12 @@ export default defineConfig({
     coverage: {
       provider: 'v8',
       reporter: ['text', 'html', 'json', 'json-summary'],
-      include: ['src/services/dbIntegrationService.ts'],
+      include: [
+        'src/services/dbIntegrationService.ts',
+        'src/maintenance/maintenance.ts',
+        'src/maintenance/maintenanceDo.ts',
+        'src/maintenance/worker.ts'
+      ],
       exclude: ['src/**/*.d.ts'],
       thresholds: {
         lines: 100,
